@@ -1,5 +1,5 @@
 {
-  "originHash" : "e879e982ea00b064ff36a39839e1837f5a8bffe91c94f29a42533190bf7058c3",
+  "originHash" : "3de34603e479b6d00b0bb8308aada44f481ac6cf0fd00d2d6e5d2fefd4366004",
   "pins" : [
     {
       "identity" : "allocatedunfairlock",
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-log.git",
       "state" : {
-        "revision" : "4038b6a4f74a1426f47eb1dd5b4bb5628a15d597",
-        "version" : "1.16.1"
+        "revision" : "a8e21d20ba39cdcbd148faf0ea78c7c28206449c",
+        "version" : "1.18.0"
       }
     },
     {
